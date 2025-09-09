@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--반응형웹에 필요한 뷰포트설정-->
+  <title>반응형웹</title>
+  <style>
+    html{font-size: 16px;}
+    div{font-size: 20px;}
+    div > p:first-child{      
+      font-size: 2em;
+    }
+    div > p{
+      border: 1px solid red;
+      padding-left: 2em;
+    }
+    div > p:last-child{
+      font-size: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    px은 절대갑 단위
+    <p>em은 부모 요소의 글꼴 크기</p>
+    <p>rem은 루트(html) 요소의 글꼴 크기</p>
+  </div>
+</body>
+</html>

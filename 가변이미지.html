@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    div{width: 50%;}
+    img{max-width: 100%;}
+  </style>
+</head>
+<body>
+  <div>
+    <img src="img/1.jpg" alt="">
+  </div>
+  <picture>
+    <!--브라우저 넓이가 1200px이상이면 보여지는 이미지-->
+    <source srcset="img/3.jpg" media="(min-width: 1200px)">
+
+    <!--브라우저 넓이가 800px이상이면 보여지는 이미지-->
+    <source srcset="img/2.jpg" media="(min-width: 800px)">
+
+    <!--기본적으로 보여지는 이미지-->
+    <img src="img/1.jpg">
+  </picture>
+</body>
+</html>

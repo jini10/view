@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .msg{
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      height: 100px;
+      padding: 0.5em;
+      border: 1px solid black;
+      font-size: 1.5em;
+    }
+    .msg_text{
+      width: calc(100% - 100px); /*100px을 뺀 나머지 영역이 텍스트 공간이됨 (불필요한 여백 제거*/
+      height: 100%;
+      border: none;
+      resize: none;
+      font-size: inherit;
+    }
+    .msg_send{
+      width: 100px;
+      height: 100%;
+      border-radius: 8px;
+      background-color: #9ec4cf;
+    }
+  </style>
+</head>
+<body>
+  <div class="msg">
+    <textarea class="msg_text"></textarea>
+    <button class="msg_send">전송</button>
+  </div>
+</body>
+</html>
